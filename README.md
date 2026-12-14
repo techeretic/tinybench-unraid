@@ -30,7 +30,7 @@ The [full list](https://github.com/techeretic/TinyBench.Tools#-whats-inside) is 
 2. Click **Install**. The only setting is the **WebUI port** (default `8080`).
 3. Open the WebUI from the Docker tab, or go to `http://<your-server-ip>:8080`.
 
-The container is about 33 MB (amd64 and arm64) and runs read-only with `no-new-privileges`. It doesn't need any appdata paths.
+The image is about 190 MB to download (it includes the on-device AI models), for amd64 and arm64. It runs read-only with `no-new-privileges`. It doesn't need any appdata paths.
 
 ## Use HTTPS for the AI tools and offline use
 
