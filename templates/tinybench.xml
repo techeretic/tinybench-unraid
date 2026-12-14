@@ -1,0 +1,24 @@
+<?xml version="1.0"?>
+<Container version="2">
+  <Name>TinyBench</Name>
+  <Repository>ghcr.io/techeretic/tinybench:latest</Repository>
+  <Registry>https://github.com/techeretic/TinyBench.Tools/pkgs/container/tinybench</Registry>
+  <Network>bridge</Network>
+  <Shell>sh</Shell>
+  <Privileged>false</Privileged>
+  <Icon>https://raw.githubusercontent.com/techeretic/TinyBench.Tools/main/public/icons/icon-512.png</Icon>
+  <WebUI>http://[IP]:[PORT:80]/</WebUI>
+  <Overview>TinyBench.Tools is a toolbox of 100+ small tools that run in your browser: PDF, image, text, developer and everyday tools. Files never leave your browser, there is no account, and the container makes no outside requests. Note: the AI tools need HTTPS (or localhost) because browsers only allow them in a secure context, so open it through your HTTPS reverse proxy to use those. Everything else works over plain http.</Overview>
+  <Support>https://github.com/techeretic/TinyBench.Tools/issues</Support>
+  <Project>https://tinybench.tools</Project>
+  <TemplateURL>https://raw.githubusercontent.com/techeretic/tinybench-unraid/main/templates/tinybench.xml</TemplateURL>
+  <ReadMe>https://github.com/techeretic/TinyBench.Tools#-self-host</ReadMe>
+  <Category>Tools: Productivity:</Category>
+  <ExtraSearchTerms>pdf image converter developer tools offline privacy it-tools</ExtraSearchTerms>
+  <License>FSL-1.1-ALv2</License>
+  <Screenshot>https://raw.githubusercontent.com/techeretic/TinyBench.Tools/main/public/screenshots/wide.png</Screenshot>
+  <Changes>1.1.0: first Community Apps listing.</Changes>
+  <Date>2026-12-14</Date>
+  <ExtraParams>--read-only --security-opt no-new-privileges:true</ExtraParams>
+  <Config Name="WebUI port" Target="80" Default="8080" Mode="tcp" Description="Port to open TinyBench on." Type="Port" Display="always" Required="true" Mask="false">8080</Config>
+</Container>

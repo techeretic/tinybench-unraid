@@ -1,0 +1,6 @@
+<?xml version="1.0"?>
+<CommunityApplications>
+  <Profile>Templates for TinyBench.Tools, a set of 100+ small tools that run in your browser. Nothing is uploaded and it works offline. Support and bug reports: https://github.com/techeretic/TinyBench.Tools/issues</Profile>
+  <Icon>https://raw.githubusercontent.com/techeretic/TinyBench.Tools/main/public/icons/icon-512.png</Icon>
+  <WebPage>https://tinybench.tools</WebPage>
+</CommunityApplications>
